@@ -9,6 +9,7 @@ For example:
 
 File also shows analysing quantity bought vs product price
 
-<img width="766" height="435" alt="image" src="https://github.com/user-attachments/assets/7e5ae227-1e1b-441c-a008-940f98fbc771" />
+<img width="844" height="430" alt="image" src="https://github.com/user-attachments/assets/22189580-f9f2-4c57-bedd-b11580fd6292" />
+
 
 
